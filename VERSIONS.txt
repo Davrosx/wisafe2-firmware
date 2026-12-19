@@ -1,8 +1,16 @@
-Release 0.5.5 (2026-12-19)
-  Bridge firmware (ESPHome, firealarm.yaml)  0.5.5
-  Radio driver (RP2040)                      0.5.5
+Release 0.5.6 (2026-12-19)
+  Bridge firmware (ESPHome, firealarm.yaml)  0.5.6
+  Radio driver (RP2040)                      0.5.6
   Bootloader (RP2040)                        b3
-  Test radio drivers                         0.5.6a_TEST, 0.5.6b_TEST
+  Test radio drivers                         0.5.7a_TEST, 0.5.7b_TEST
+
+0.5.6  Linked alarm: Home Assistant can sound every Wi-Safe 2 alarm when another
+       smoke detector goes off (start 50 <id> 81 00, from C19HOP) and stop it when
+       that clears (51 <id> 81, inferred, untested). "Link other smoke alarms"
+       switch (off after install), Home Assistant actions linked_alarm_start /
+       linked_alarm_stop, "Linked alarm result" sensor. At most one start a minute;
+       alarm-off only after the bridge's own start; Silence works on it.
+       NOT YET TESTED LIVE.
 
 0.5.5  Radio driver updates are pinned by SHA-256 (new "Radio driver update SHA-256"
        entity), checked before anything is written and again before the image is
