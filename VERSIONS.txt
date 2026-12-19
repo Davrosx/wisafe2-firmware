@@ -1,0 +1,12 @@
+Release 0.5.5 (2026-12-19)
+  Bridge firmware (ESPHome, firealarm.yaml)  0.5.5
+  Radio driver (RP2040)                      0.5.5
+  Bootloader (RP2040)                        b3
+  Test radio drivers                         0.5.6a_TEST, 0.5.6b_TEST
+
+0.5.5  Radio driver updates are pinned by SHA-256 (new "Radio driver update SHA-256"
+       entity), checked before anything is written and again before the image is
+       accepted. Downloads follow redirects. Radio driver code unchanged from 0.5.4
+       apart from its version.
+0.5.4  https downloads (certificate bundle) for radio driver updates.
+0.5.3  Bootloader b3; over-the-link radio driver updates.
