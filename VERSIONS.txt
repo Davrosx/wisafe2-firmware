@@ -10,7 +10,8 @@ Release 0.5.6 (2026-12-19)
        switch (off after install), Home Assistant actions linked_alarm_start /
        linked_alarm_stop, "Linked alarm result" sensor. At most one start a minute;
        alarm-off only after the bridge's own start; Silence works on it.
-       NOT YET TESTED LIVE.
+       Tested live 2026-12-19: fire (81) and CO (41) both sound every alarm, with
+       distinct fire / CO sounder patterns; alarm-off (51) stops them.
 
 0.5.5  Radio driver updates are pinned by SHA-256 (new "Radio driver update SHA-256"
        entity), checked before anything is written and again before the image is
