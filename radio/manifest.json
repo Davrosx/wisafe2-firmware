@@ -1,0 +1,46 @@
+{
+  "about": "WiSafe2 radio driver builds that the bridge can install over the link. Newest first. Each URL is pinned to a commit; the bridge only writes a file whose SHA-256 matches.",
+  "min_bridge": "0.5.6",
+  "versions": [
+    {
+      "version": "0.5.8z",
+      "kind": "twin",
+      "note": "same code as 0.5.8",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/27528048444c5f57c4d2646c3ab411e90c7b13d8/radio/0.5.8z/wisafe2_radio_driver_v0.5.8z.bin",
+      "sha256": "43f38d002e2732483f209174121a73876fcccc0a2ea3fdc787bfa0afc74285e9",
+      "bytes": 84480
+    },
+    {
+      "version": "0.5.8",
+      "kind": "release",
+      "note": "release 0.5.8",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/27528048444c5f57c4d2646c3ab411e90c7b13d8/radio/0.5.8/wisafe2_radio_driver_v0.5.8.bin",
+      "sha256": "6bb3bded50db7f73af5dba45eeb20fe392e0d27e44da14e15b0d41f50df93ab0",
+      "bytes": 84480
+    },
+    {
+      "version": "0.5.8a",
+      "kind": "test",
+      "note": "same code as 0.5.7",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/9e5319fcd212de0009e5036f39c85d69080a2f5b/radio/0.5.8a/wisafe2_radio_driver_v0.5.8a_TEST.bin",
+      "sha256": "f00ffef85b615b6351d40628ad102642eb3d562658b236354b5ae8d78f41f678",
+      "bytes": 84480
+    },
+    {
+      "version": "0.5.7",
+      "kind": "release",
+      "note": "release 0.5.7",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/69b63e0e7104703e007d4738fa86fcabbeaeb69e/radio/0.5.7/wisafe2_radio_driver_v0.5.7.bin",
+      "sha256": "5f9f054adf34ed43345e5f7fbf4e4cda352c3f476e1ce8cdf49676d4c9e0aa01",
+      "bytes": 84480
+    },
+    {
+      "version": "0.5.6",
+      "kind": "release",
+      "note": "oldest with the linked alarm",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/8503898666e5a79c90c5c48dfcf0903678716695/radio/0.5.6/wisafe2_radio_driver_v0.5.6.bin",
+      "sha256": "5ec2487d959c8d1994c962046aaa076beffb497cd818342dda63cc51d7ba9628",
+      "bytes": 84480
+    }
+  ]
+}
