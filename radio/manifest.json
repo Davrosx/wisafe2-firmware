@@ -3,6 +3,14 @@
   "min_bridge": "0.5.6",
   "versions": [
     {
+      "version": "0.5.9a",
+      "kind": "test",
+      "note": "diagnostics: SS watch + auto radio power-cycle",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/cd0fe76a053bdd4a0f1d7bdb04592edf0b208bd9/radio/0.5.9a/wisafe2_radio_driver_v0.5.9a_TEST.bin",
+      "sha256": "ad1fc06eb13be2a3a4bc986795c85ecbfb03abfa4aede83bd4212836815c1597",
+      "bytes": 84224
+    },
+    {
       "version": "0.5.9z",
       "kind": "twin",
       "note": "v2 board testing twin (same code as 0.5.8)",
