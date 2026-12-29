@@ -3,6 +3,22 @@
   "min_bridge": "0.5.6",
   "versions": [
     {
+      "version": "0.6.0b",
+      "kind": "test",
+      "note": "v2 Pico: adds all-clear status (clears old gateway faults)",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/f0476c97b9f94b086d40e4bbe83eace8a890ace1/radio/0.6.0b/wisafe2_radio_driver_v0.6.0b_TEST.bin",
+      "sha256": "6b8a0988f9fd91c72d224b990a86676cb0d21562e5c2b7fed52f0dfb298accfa",
+      "bytes": 92672
+    },
+    {
+      "version": "0.6.0bz",
+      "kind": "twin",
+      "note": "same code as 0.6.0b",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/f0476c97b9f94b086d40e4bbe83eace8a890ace1/radio/0.6.0bz/wisafe2_radio_driver_v0.6.0bz_TEST.bin",
+      "sha256": "baab8114143e54e913ff46b031aa960a2d9c231dc127f5bc2005557132e89a4a",
+      "bytes": 92672
+    },
+    {
       "version": "0.6.0a",
       "kind": "test",
       "note": "v2 Pico: replies like the strobe, start-up wait, learn/unlearn, fire/CO tests",
