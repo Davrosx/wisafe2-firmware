@@ -3,6 +3,22 @@
   "min_bridge": "0.5.6",
   "versions": [
     {
+      "version": "0.6.0a",
+      "kind": "test",
+      "note": "v2 Pico: replies like the strobe, start-up wait, learn/unlearn, fire/CO tests",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/48b4be00190355b6872dc41a48bb6732a0a2b0c6/radio/0.6.0a/wisafe2_radio_driver_v0.6.0a_TEST.bin",
+      "sha256": "4b4449fd6dbe0a28c6019489890864b4afe308c9f691f5381a4a02bb01d384d7",
+      "bytes": 93696
+    },
+    {
+      "version": "0.6.0az",
+      "kind": "twin",
+      "note": "same code as 0.6.0a",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/48b4be00190355b6872dc41a48bb6732a0a2b0c6/radio/0.6.0az/wisafe2_radio_driver_v0.6.0az_TEST.bin",
+      "sha256": "869f02ef3a11931e9cfc6de8e6e1616fe51261ac5206b1d0f353b916e17f5240",
+      "bytes": 93696
+    },
+    {
       "version": "0.5.9d",
       "kind": "test",
       "note": "power-cycles a radio that ignores us; 10 s off",
