@@ -1,6 +1,6 @@
 # WiSafe2 bridge firmware files
 
-Built firmware for the WiSafe2 bridge's RP2040 (radio driver and bootloader).
+Built firmware for the WiSafe2 bridge's Raspberry Pi Pico (radio driver and bootloader).
 These files contain no passwords, keys or network details.
 
 `radio/<release>/` holds, for each release:
