@@ -3,6 +3,22 @@
   "min_bridge": "0.5.6",
   "versions": [
     {
+      "version": "0.6.0d",
+      "kind": "test",
+      "note": "v2 Pico: mains failed / calibration per device, fault records",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/d6dde9bc107f333bfca90c4c142e4c2ead98f83c/radio/0.6.0d/wisafe2_radio_driver_v0.6.0d_TEST.bin",
+      "sha256": "d0a855bc0e15479c59e282e451b6456c55d237c2dd763b8f05de279078600fa0",
+      "bytes": 96000
+    },
+    {
+      "version": "0.6.0dz",
+      "kind": "twin",
+      "note": "same code as 0.6.0d",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/d6dde9bc107f333bfca90c4c142e4c2ead98f83c/radio/0.6.0dz/wisafe2_radio_driver_v0.6.0dz_TEST.bin",
+      "sha256": "a201d8a5b9724186ebd582476db5e4d3b927d085250e9f6e07b4bb5555b25cc5",
+      "bytes": 96000
+    },
+    {
       "version": "0.6.0c",
       "kind": "test",
       "note": "v2 Pico: all-clear sends healthy 05; status test mode",
