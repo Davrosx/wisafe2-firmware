@@ -3,6 +3,22 @@
   "min_bridge": "0.5.6",
   "versions": [
     {
+      "version": "0.6.0f",
+      "kind": "test",
+      "note": "v2 Pico: version matching bridge 0.6.0f (device list retry); same code as 0.6.0e",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/0b1b55cab7dabc6270f122026005c4a5543799f5/radio/0.6.0f/wisafe2_radio_driver_v0.6.0f_TEST.bin",
+      "sha256": "1e7e15e26d5898d30df4fc13918d094de9dbfaeed19aaeabfcad81c8a75dd98b",
+      "bytes": 97792
+    },
+    {
+      "version": "0.6.0fz",
+      "kind": "twin",
+      "note": "same code as 0.6.0f",
+      "url": "https://raw.githubusercontent.com/Davrosx/wisafe2-firmware/0b1b55cab7dabc6270f122026005c4a5543799f5/radio/0.6.0fz/wisafe2_radio_driver_v0.6.0fz_TEST.bin",
+      "sha256": "7c3dc46ade78db00c0739a88b2183c474e1d89c0a21a23cb0bdd3f5db00d8dc4",
+      "bytes": 97792
+    },
+    {
       "version": "0.6.0e",
       "kind": "test",
       "note": "v2 Pico: ask devices for fault details; Allow chirp covers flag 20",

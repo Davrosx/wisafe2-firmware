@@ -19,3 +19,6 @@ Release 0.5.6 (2026-12-19)
        apart from its version.
 0.5.4  https downloads (certificate bundle) for radio driver updates.
 0.5.3  Bootloader b3; over-the-link radio driver updates.
+
+0.6.0f / 0.6.0fz (2026-12-31)  v2 Pico. Same code as 0.6.0e; version raised to match
+       bridge 0.6.0f (bridge re-asks for the device list until it arrives).
